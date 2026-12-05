@@ -21,10 +21,15 @@ export function createCakeCard(product) {
   category.className = 'cake-category'; category.textContent = product.category;
   const heading = document.createElement('h3'); heading.textContent = product.title;
   const description = document.createElement('p'); description.textContent = product.description;
+  const flavor = document.createElement('p');
+  flavor.className = 'cake-flavor';
+  flavor.textContent = product.flavorSuggestion ? `Flavor suggestion: ${product.flavorSuggestion}` : '';
   const link = document.createElement('a');
   link.href = photo.href; link.className = 'text-link'; link.textContent = 'Customize This Cake';
   link.setAttribute('aria-label', `Customize This Cake: ${product.title}`);
-  copy.append(category, heading, description, link); card.append(photo, copy);
+  copy.append(category, heading, description);
+  if (product.flavorSuggestion) copy.append(flavor);
+  copy.append(link); card.append(photo, copy);
   return card;
 }
 export function renderProducts(container, products) {

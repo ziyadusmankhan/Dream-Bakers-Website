@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "pages": 6,
-  "internalReferencesChecked": 297,
+  "internalReferencesChecked": 341,
   "jsSyntax": "PASS",
   "sharedBuildIdempotent": "PASS",
   "seoActivationInIsolatedFixture": "PASS",

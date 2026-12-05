@@ -11,7 +11,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--only-missing', action='store_true', help='Keep existing derivatives unchanged.')
 args = parser.parse_args()
 sources = ROOT / 'assets/cakes'
-for source in sorted(p for p in sources.rglob('*') if p.suffix.lower() in ('.jpg', '.jpeg') and 'optimized' not in p.relative_to(sources).parts):
+for source in sorted(p for p in sources.rglob('*') if p.suffix.lower() in ('.jpg', '.jpeg', '.png') and 'optimized' not in p.relative_to(sources).parts):
     # Retain legacy B1-B7 URLs; organize additional photos in named collections.
     relative = source.relative_to(sources)
     key = Path(source.stem) if source.stem in {f'B{i}' for i in range(1, 8)} else relative.with_suffix('')

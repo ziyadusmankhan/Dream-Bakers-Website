@@ -81,6 +81,123 @@
     }
   },
   {
+    "image": "birthdays/abrish-masha-birthday.png",
+    "originalBytes": 1727730,
+    "webpBytes": {
+      "400": 31560,
+      "640": 57232,
+      "1000": 95772
+    }
+  },
+  {
+    "image": "birthdays/ahmed-37-blue-birthday.png",
+    "originalBytes": 2367048,
+    "webpBytes": {
+      "400": 63364,
+      "640": 125122,
+      "1000": 216780
+    }
+  },
+  {
+    "image": "birthdays/arham-boss-baby.png",
+    "originalBytes": 2533604,
+    "webpBytes": {
+      "400": 69912,
+      "640": 137300,
+      "1000": 239542
+    }
+  },
+  {
+    "image": "birthdays/happy-birthday-my-love.png",
+    "originalBytes": 2121859,
+    "webpBytes": {
+      "400": 31762,
+      "640": 61122,
+      "1000": 109138
+    }
+  },
+  {
+    "image": "birthdays/parkha-ninth-birthday.jpg",
+    "originalBytes": 160957,
+    "webpBytes": {
+      "400": 44750,
+      "640": 85762,
+      "1000": 143580
+    }
+  },
+  {
+    "image": "birthdays/shizu-pink-car-butterfly.jpg",
+    "originalBytes": 157173,
+    "webpBytes": {
+      "400": 32452,
+      "640": 58268,
+      "1000": 101756
+    }
+  },
+  {
+    "image": "celebrations/bilal-kainat-mehndi-cake.png",
+    "originalBytes": 1681345,
+    "webpBytes": {
+      "400": 26104,
+      "640": 45810,
+      "1000": 79160
+    }
+  },
+  {
+    "image": "celebrations/halis-kainat-baat-pakki-set.png",
+    "originalBytes": 1798597,
+    "webpBytes": {
+      "400": 34386,
+      "640": 74534,
+      "1000": 143474
+    }
+  },
+  {
+    "image": "celebrations/hasnain-taqdees-gold-engagement.png",
+    "originalBytes": 1700599,
+    "webpBytes": {
+      "400": 59512,
+      "640": 115954,
+      "1000": 194792
+    }
+  },
+  {
+    "image": "celebrations/love-notes-birthday.jpg",
+    "originalBytes": 67644,
+    "webpBytes": {
+      "400": 23338,
+      "640": 42068,
+      "1000": 71736
+    }
+  },
+  {
+    "image": "celebrations/mehndi-floral-sheet-cake.png",
+    "originalBytes": 2156723,
+    "webpBytes": {
+      "400": 65166,
+      "640": 125156,
+      "1000": 218494
+    }
+  },
+  {
+    "image": "celebrations/qasim-areeba-baat-pakki.jpg",
+    "originalBytes": 138459,
+    "webpBytes": {
+      "400": 27618,
+      "640": 48678,
+      "1000": 85810
+    }
+  },
+  {
+    "image": "celebrations/royal-blue-ribbon-birthday.jpg",
+    "originalBytes": 163301,
+    "webpBytes": {
+      "400": 31084,
+      "640": 60390,
+      "1000": 102610
+    }
+  },
+  {
     "image": "occasions/baby-boy-aqiqah.jpg",
     "originalBytes": 2530208,
     "webpBytes": {
