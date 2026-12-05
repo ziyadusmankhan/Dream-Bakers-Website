@@ -15,7 +15,7 @@ Preview from this directory with `node tests/server.cjs`, then open <http://127.
 - `css/effects.css` and `js/effects.js` implement the requested photo sheen, dropdown, social/icon/menu hovers, typewriter and scroll reveals. The larger shared logos and fixed/header WhatsApp actions are documented in `docs/INTERACTIONS.md`. Run `npm run test:interactions` to verify them.
 - `js/order.js` and `js/contact.js` manage their forms; `forms.js` provides validation; `whatsapp.js` provides the phone number, message generation and navigation.
 - Original photos remain untouched. `scripts/optimize-images.py` regenerates WebP derivatives using Pillow. Local Fraunces and Outfit Latin variable fonts include their OFL licenses.
-- The gallery includes 22 designs. Additional original JPEGs are grouped under `assets/cakes/birthday/`, `themes/` and `occasions/`, with matching collection folders in `assets/cakes/optimized/`. Run `python scripts/optimize-images.py --only-missing` to add 400, 640 and 1000 pixel WebP derivatives at the existing quality setting (86) without replacing existing assets, then run `npm run build` to refresh gallery cards and order options. Keep original photo files intact.
+- The gallery includes 35 designs. Original cake photos are grouped under `assets/cakes/birthday/`, `themes/`, `occasions/`, `celebrations/` and `birthdays/`, with matching collection folders in `assets/cakes/optimized/`. Run `python scripts/optimize-images.py --only-missing` to add 400, 640 and 1000 pixel WebP derivatives at the existing quality setting (86) without replacing existing assets, then run `npm run build` to refresh gallery cards and order options. Keep original photo files intact. New flavor pairings are suggestions only because the photos do not show the cake fillings; the actual variety remains selectable in the order form.
 
 ## Verification
 
@@ -29,7 +29,7 @@ Generated QA screenshots and the local client prompt are excluded from Git. JSON
 
 ## Cloudflare and production SEO
 
-Keep the existing static Cloudflare deployment. No framework adapter or server is required. The page and asset URLs assume the site is hosted at the domain root. `_headers` supplies conservative caching/security headers where supported by the current Cloudflare static asset product. Serve `404.html` with a 404 status; for Workers Static Assets, verify the existing deployment uses `assets.not_found_handling = "404-page"`. The local test server already uses real 404 responses. Do not configure a single-page-app fallback.
+Keep the existing Cloudflare Workers Static Assets deployment. No framework adapter or server is required. `wrangler.jsonc` serves the static site from the repository root, uses the root `404.html`, and includes the required `previews` block. `.assetsignore` keeps source code, tests, docs and original photos out of the public asset bundle. The page and asset URLs assume the site is hosted at the domain root. `_headers` supplies caching and security headers for static assets. `npx wrangler preview` creates a branch Preview; `npx wrangler deploy` publishes the Worker. Do not configure a single-page-app fallback.
 
 The supplied production domain could not be verified from this environment (HTTP 403). After independently verifying HTTPS, routing and redirects, run:
 

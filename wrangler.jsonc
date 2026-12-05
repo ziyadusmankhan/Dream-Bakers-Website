@@ -1,0 +1,9 @@
+{
+  "name": "dream-bakerz-website",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}
