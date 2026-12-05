@@ -29,7 +29,7 @@ Generated QA screenshots and the local client prompt are excluded from Git. JSON
 
 ## Cloudflare and production SEO
 
-Keep the existing static Cloudflare deployment. No framework adapter or server is required. The page and asset URLs assume the site is hosted at the domain root. `_headers` supplies conservative caching/security headers where supported by the current Cloudflare static asset product. Serve `404.html` with a 404 status; for Workers Static Assets, verify the existing deployment uses `assets.not_found_handling = "404-page"`. The local test server already uses real 404 responses. Do not configure a single-page-app fallback.
+Keep the existing Cloudflare Workers Static Assets deployment. No framework adapter or server is required. `wrangler.jsonc` serves the static site from the repository root, uses the root `404.html`, and includes the required `previews` block. `.assetsignore` keeps source code, tests, docs and original photos out of the public asset bundle. The page and asset URLs assume the site is hosted at the domain root. `_headers` supplies caching and security headers for static assets. `npx wrangler preview` creates a branch Preview; `npx wrangler deploy` publishes the Worker. Do not configure a single-page-app fallback.
 
 The supplied production domain could not be verified from this environment (HTTP 403). After independently verifying HTTPS, routing and redirects, run:
 
